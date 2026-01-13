@@ -1,6 +1,7 @@
 import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 import { AnimatePresence } from 'framer-motion';
 import ScrollToTop from './components/ScrollToTop';
+import Header from './components/Header';
 import PageTransition from './components/PageTransition';
 import LandingPage from './pages/LandingPage';
 import PricingPage from './pages/PricingPage';
@@ -41,6 +42,7 @@ function App() {
     <BrowserRouter>
       <ScrollToTop />
       <div className="min-h-screen">
+        <Header />
         <AnimatedRoutes />
       </div>
     </BrowserRouter>

@@ -1,8 +1,9 @@
 import React from 'react';
-import Header from '../components/Header';
 import Footer from '../components/Footer';
+import usePageTitle from '../hooks/usePageTitle';
 
 const BookDemo = () => {
+    usePageTitle('Book a Demo');
     const partners = [
         { name: 'Agram', logo: '/images/partners/agram.png' },
         { name: 'Symmetric', logo: '/images/partners/symmetric.png' },
@@ -32,8 +33,6 @@ const BookDemo = () => {
 
     return (
         <div className="min-h-screen">
-            <Header />
-
             {/* Hero Section */}
             <section className="pt-16 md:pt-20 pb-12 bg-white">
                 <div className="container mx-auto px-6 max-w-7xl text-center">

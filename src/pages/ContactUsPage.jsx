@@ -1,12 +1,11 @@
 import React from 'react';
-import Header from '../components/Header';
 import Footer from '../components/Footer';
+import usePageTitle from '../hooks/usePageTitle';
 
 const Contact = () => {
+    usePageTitle('Contact Us');
     return (
         <div className="min-h-screen">
-            <Header />
-
             {/* Hero Section */}
             <section className="pt-16 md:pt-20 pb-12 bg-white">
                 <div className="container mx-auto px-6 max-w-7xl">

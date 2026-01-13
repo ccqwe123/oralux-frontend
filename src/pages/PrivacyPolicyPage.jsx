@@ -1,8 +1,9 @@
 import React, { useState, useEffect } from 'react';
-import Header from '../components/Header';
 import Footer from '../components/Footer';
+import usePageTitle from '../hooks/usePageTitle';
 
 const PrivacyPolicy = () => {
+    usePageTitle('Privacy Policy');
     const [activeSection, setActiveSection] = useState('introduction');
 
     const sections = [

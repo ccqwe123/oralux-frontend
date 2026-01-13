@@ -1,10 +1,11 @@
 import React from 'react';
-import Header from '../components/Header';
 import Footer from '../components/Footer';
 import PricingSection from '../components/PricingSection';
 import FAQSection from '../components/FAQSection';
+import usePageTitle from '../hooks/usePageTitle';
 
 const Feature2Page = () => {
+    usePageTitle('Inventory Management');
     const features = [
         {
             title: "Real-Time Expense Tracking",
@@ -22,8 +23,6 @@ const Feature2Page = () => {
 
     return (
         <div className="min-h-screen">
-            <Header />
-
             {/* Hero Section */}
             <section className="pt-16 md:pt-20 bg-white">
                 <div className="container mx-auto px-6 max-w-7xl">

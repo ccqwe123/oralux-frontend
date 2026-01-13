@@ -1,5 +1,4 @@
 import React from 'react';
-import Header from '../components/Header';
 import HeroSection from '../components/HeroSection';
 import Partners from '../components/Partners';
 import FeaturesSection from '../components/FeaturesSection';
@@ -10,11 +9,12 @@ import EmpowermentSection from '../components/EmpowermentSection';
 import PricingSection from '../components/PricingSection';
 import FAQSection from '../components/FAQSection';
 import Footer from '../components/Footer';
+import usePageTitle from '../hooks/usePageTitle';
 
 const LandingPage = () => {
+    usePageTitle('Home');
     return (
         <>
-            <Header />
             <HeroSection />
             <Partners />
             <FeaturesSection />

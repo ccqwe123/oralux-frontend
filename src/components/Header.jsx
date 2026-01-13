@@ -1,10 +1,26 @@
-import { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { useState, useEffect } from 'react';
+import { Link, useLocation } from 'react-router-dom';
 
 const Header = () => {
     const [isMenuOpen, setIsMenuOpen] = useState(false);
     const [isFeaturesOpen, setIsFeaturesOpen] = useState(false);
     const [isResourcesOpen, setIsResourcesOpen] = useState(false);
+    const [isBannerVisible, setIsBannerVisible] = useState(() => {
+        return sessionStorage.getItem('bannerDismissed') !== 'true';
+    });
+    const location = useLocation();
+
+    // Close all dropdowns when route changes
+    useEffect(() => {
+        setIsMenuOpen(false);
+        setIsFeaturesOpen(false);
+        setIsResourcesOpen(false);
+    }, [location.pathname]);
+
+    const handleCloseBanner = () => {
+        setIsBannerVisible(false);
+        sessionStorage.setItem('bannerDismissed', 'true');
+    };
 
     const resourceItems = [
         { name: "Contact Us", href: "/contact" },
@@ -22,13 +38,24 @@ const Header = () => {
     return (
         <div className="sticky top-0 z-50 md:px-3 md:py-3 md:pb-0 bg-white">
             {/* Top Banner */}
-            <div className="bg-[#28728C] text-white p-[14px] text-center text-sm md:rounded-lg flex justify-center items-center gap-1">
-                <span className="truncate">Choose <strong>Oralux</strong> to transform your dental clinic into a smart, data-driven practice.</span>
-                <span className="shrink-0 flex items-center gap-1">
-                    <span className="opacity-60">·</span>
-                    <a href="#" className="underline">Learn more</a>
-                </span>
-            </div>
+            {isBannerVisible && (
+                <div className="bg-[#28728C] text-white p-[14px] text-center text-sm md:rounded-lg flex justify-center items-center gap-1 relative">
+                    <span className="truncate">Choose <strong>Oralux</strong> to transform your dental clinic into a smart, data-driven practice.</span>
+                    <span className="shrink-0 flex items-center gap-1">
+                        <span className="opacity-60">·</span>
+                        <a href="#" className="underline">Learn more</a>
+                    </span>
+                    <button
+                        onClick={handleCloseBanner}
+                        className="absolute right-3 top-1/2 -translate-y-1/2 text-white/70 hover:text-white transition-colors"
+                        aria-label="Close banner"
+                    >
+                        <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+                        </svg>
+                    </button>
+                </div>
+            )}
 
             {/* Main Navigation */}
             <header className="bg-white shadow-sm">
@@ -140,9 +167,9 @@ const Header = () => {
 
                     {/* Right Side: CTA Button and Mobile Menu Toggle */}
                     <div className="flex items-center">
-                        <a href="/book-demo" className="hidden md:block bg-primary text-white px-5 py-3 rounded-full hover:bg-[#0D5A66] transition text-sm font-medium">
+                        <Link to="/book-demo" className="hidden md:block bg-primary text-white px-5 py-3 rounded-full hover:bg-[#0D5A66] transition text-sm font-medium">
                             Book Free Demo
-                        </a>
+                        </Link>
 
                         {/* Mobile Menu Button */}
                         <button

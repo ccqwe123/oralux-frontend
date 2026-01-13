@@ -1,14 +1,14 @@
 import React from 'react';
-import Header from '../components/Header';
 import PricingCards from '../components/PricingCards';
 import CompareFeatures from '../components/CompareFeatures';
 import Partners from '../components/Partners';
 import Footer from '../components/Footer';
+import usePageTitle from '../hooks/usePageTitle';
 
 const PricingPage = () => {
+    usePageTitle('Pricing');
     return (
         <div className="min-h-screen">
-            <Header />
             <section className="py-20 bg-white">
                 <div className="container mx-auto px-6 max-w-7xl">
                     <div className="text-center mb-16 max-w-4xl mx-auto">
