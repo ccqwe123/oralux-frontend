@@ -59,7 +59,7 @@ const Header = () => {
 
             {/* Main Navigation */}
             <header className="bg-white shadow-sm">
-                <nav className="container mx-auto px-6 py-2 flex items-center justify-between max-w-7xl">
+                <nav className="container mx-auto px-6 py-2 !pb-[1rem] flex items-center justify-between max-w-7xl">
                     {/* Left Side: Logo and Navigation */}
                     <div className="flex items-center space-x-8">
                         {/* Logo */}
