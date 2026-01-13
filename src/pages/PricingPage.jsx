@@ -4,18 +4,19 @@ import CompareFeatures from '../components/CompareFeatures';
 import Partners from '../components/Partners';
 import Footer from '../components/Footer';
 import usePageTitle from '../hooks/usePageTitle';
+import { Link } from 'react-router-dom';
 
 const PricingPage = () => {
     usePageTitle('Pricing');
     return (
         <div className="min-h-screen">
             <section className="py-20 bg-white">
-                <div className="container mx-auto px-6 max-w-7xl">
+                <div className="container mx-auto px-4 md:px-6 max-w-7xl">
                     <div className="text-center mb-16 max-w-4xl mx-auto">
                         <span className="text-[#2E2E2E99] text-xs font-normal uppercase mb-4 block">
                             PLANS & PRICING
                         </span>
-                        <h1 className="text-4xl md:text-[64px] font-semibold text-[#2E2E2E] mb-6 leading-[64px] tracking-[0%]">
+                        <h1 className="text-4xl md:text-[64px] font-semibold text-[#2E2E2E] mb-6 md:leading-[64px] tracking-[0%]">
                             Affordable pricing<br />made for you
                         </h1>
                         <p className="text-[#2E2E2E] mb-8 text-lg max-w-4xl mx-auto">
@@ -59,9 +60,9 @@ const PricingPage = () => {
                             Get a closer look at how Oralux helps streamline your workflow and improve patient care.
                         </p>
                         <div className="flex justify-center flex-col md:flex-row gap-3 md:gap-4">
-                            <button className="bg-primary text-white py-3 px-6 rounded-full font-medium flex items-center justify-center gap-2 hover:bg-opacity-90 transition-all text-base md:text-lg">
+                            <Link to="/book-demo" className="bg-primary text-white py-3 px-6 rounded-full font-medium flex items-center justify-center gap-2 hover:bg-opacity-90 transition-all text-base md:text-lg">
                                 Book a demo
-                            </button>
+                            </Link>
                             <button className="bg-transparent border border-primary text-primary px-6 md:px-8 py-3 rounded-full hover:bg-primary hover:text-white transition flex items-center justify-center gap-2 shadow-lg text-base md:text-lg">
                                 Watch How Oralux Works
                                 <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">

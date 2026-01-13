@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 
 const Footer = () => {
     return (
@@ -32,7 +33,7 @@ const Footer = () => {
             </div>
 
             {/* Main Footer Content */}
-            <div className="container mx-auto px-6 max-w-7xl pt-20 pb-12">
+            <div className="container mx-auto px-4 md:px-6 max-w-7xl pt-20 pb-12">
                 <div className="flex flex-col md:flex-row justify-between items-start gap-12 md:gap-4 mb-6">
                     {/* Logo Section */}
                     <div className="w-full md:w-3/4">
@@ -57,9 +58,14 @@ const Footer = () => {
                         <div>
                             <h4 className="font-medium text-base text-[#353535] mb-2">Oralux</h4>
                             <ul className="space-y-[10px]">
-                                {['About Us', 'Contact', 'Pricing', 'Schedule a demo'].map((item) => (
-                                    <li key={item}>
-                                        <a href="#" className="text-[#35353580] text-base hover:text-[#0780AA] font-normal transition-colors">{item}</a>
+                                {[
+                                    { name: 'About Us', path: '/about' },
+                                    { name: 'Contact', path: '/contact' },
+                                    { name: 'Pricing', path: '/pricing' },
+                                    { name: 'Schedule a demo', path: '/book-demo' }
+                                ].map((item) => (
+                                    <li key={item.name}>
+                                        <Link to={item.path} className="text-[#35353580] text-base hover:text-[#0780AA] font-normal transition-colors">{item.name}</Link>
                                     </li>
                                 ))}
                             </ul>
@@ -69,9 +75,13 @@ const Footer = () => {
                         <div>
                             <h4 className="font-medium text-base text-[#353535] mb-2">Resources</h4>
                             <ul className="space-y-[10px]">
-                                {['FAQs', 'Privacy Policy', 'Terms and Conditions'].map((item) => (
-                                    <li key={item}>
-                                        <a href="#" className="text-[#35353580] text-base hover:text-[#0780AA] font-normal transition-colors">{item}</a>
+                                {[
+                                    { name: 'FAQs', path: '/faq' },
+                                    { name: 'Privacy Policy', path: '/privacy-policy' },
+                                    { name: 'Terms and Conditions', path: '/terms' }
+                                ].map((item) => (
+                                    <li key={item.name}>
+                                        <Link to={item.path} className="text-[#35353580] text-base hover:text-[#0780AA] font-normal transition-colors">{item.name}</Link>
                                     </li>
                                 ))}
                             </ul>

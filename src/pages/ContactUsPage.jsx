@@ -8,7 +8,7 @@ const Contact = () => {
         <div className="min-h-screen">
             {/* Hero Section */}
             <section className="pt-16 md:pt-20 pb-12 bg-white">
-                <div className="container mx-auto px-6 max-w-7xl">
+                <div className="container mx-auto px-4 md:px-6 max-w-7xl">
                     <div className="mb-6">
                         <div className="inline-block bg-[#deecf2] text-[#0780aa] text-xs font-medium px-3 py-2 rounded-full uppercase tracking-wider">
                             TRANSFORM YOUR DENTAL CLINIC TODAY
@@ -25,7 +25,7 @@ const Contact = () => {
 
             {/* Contact Info Section */}
             <section className="py-12 md:py-16 bg-white text-lg">
-                <div className="container mx-auto px-6 max-w-7xl">
+                <div className="container mx-auto px-4 md:px-6 max-w-7xl">
                     {/* Socials Row */}
                     <div className="grid grid-cols-1 md:grid-cols-[500px_1fr] gap-4 md:gap-8 py-8 border-t border-gray-200">
                         <div className="text-[#1A1A1A] font-medium">Socials</div>

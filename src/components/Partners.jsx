@@ -20,16 +20,33 @@ const Partners = () => {
                 </p>
 
                 {/* Partner Logos */}
-                <div className="flex flex-wrap justify-center items-center gap-8 md:gap-12">
-                    {partners.map((partner) => (
-                        <div key={partner.name} className="grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-300">
-                            <img
-                                src={partner.logo}
-                                alt={partner.name}
-                                className="h-6 md:h-6 object-contain"
-                            />
-                        </div>
-                    ))}
+                <div className="w-full inline-flex flex-nowrap overflow-hidden [mask-image:_linear-gradient(to_right,transparent_0,_black_128px,_black_calc(100%-128px),transparent_100%)]">
+                    <ul className="flex items-center justify-center md:justify-start [&_li]:mx-8 [&_img]:max-w-none animate-infinite-scroll">
+                        {partners.map((partner, index) => (
+                            <li key={`${partner.name}-${index}`}>
+                                <div className="grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-300">
+                                    <img
+                                        src={partner.logo}
+                                        alt={partner.name}
+                                        className="h-6 md:h-8 object-contain"
+                                    />
+                                </div>
+                            </li>
+                        ))}
+                    </ul>
+                    <ul className="flex items-center justify-center md:justify-start [&_li]:mx-8 [&_img]:max-w-none animate-infinite-scroll" aria-hidden="true">
+                        {partners.map((partner, index) => (
+                            <li key={`${partner.name}-duplicate-${index}`}>
+                                <div className="grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-300">
+                                    <img
+                                        src={partner.logo}
+                                        alt={partner.name}
+                                        className="h-6 md:h-8 object-contain"
+                                    />
+                                </div>
+                            </li>
+                        ))}
+                    </ul>
                 </div>
             </div>
         </section>

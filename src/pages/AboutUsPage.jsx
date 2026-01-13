@@ -8,7 +8,7 @@ const AboutUs = () => {
         <div className="min-h-screen">
             {/* Hero Section */}
             <section className="py-16 md:py-20 bg-[#F8FAFC]">
-                <div className="container mx-auto px-6 max-w-7xl">
+                <div className="container mx-auto px-4 md:px-6 max-w-7xl">
                     <div className="flex flex-col md:flex-row items-center gap-8 md:gap-16">
                         {/* Left Content */}
                         <div className="md:w-1/2">
@@ -31,7 +31,7 @@ const AboutUs = () => {
 
             {/* Content Section */}
             <section className="py-16 md:py-20 bg-white">
-                <div className="container mx-auto px-6 max-w-7xl">
+                <div className="container mx-auto px-4 md:px-6 max-w-7xl">
                     {/* Centered Paragraph */}
                     <p className="text-center text-[#1A1A1A] text-base md:text-[32px] py-16 !leading-[120%] mb-12 md:mb-16 max-w-[944px] mx-auto">
                         This is a sample paragraph used as placeholder text. It provides a sense of how written content will look within a layout without relying on the final copy. You can replace this text with your actual content once it becomes available.

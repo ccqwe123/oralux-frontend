@@ -129,7 +129,7 @@ const FaqsPage = () => {
         <div className="min-h-screen">
             {/* Hero Section */}
             <section className="pt-16 md:pt-20 pb-12 bg-white">
-                <div className="container mx-auto px-6 max-w-7xl">
+                <div className="container mx-auto px-4 md:px-6 max-w-7xl">
                     <div className="mb-6">
                         <div className="inline-block bg-[#deecf2] text-[#0780aa] text-xs font-medium px-3 py-2 rounded-full uppercase tracking-wider">
                             GOT ANY QUESTIONS?
@@ -146,7 +146,7 @@ const FaqsPage = () => {
 
             {/* FAQ Section */}
             <section className="py-12 md:py-16 bg-white">
-                <div className="container mx-auto px-6 max-w-7xl">
+                <div className="container mx-auto px-4 md:px-6 max-w-7xl">
                     <div className="flex flex-col md:flex-row gap-8 md:gap-16">
                         {/* Mobile Dropdown */}
                         <div className="md:hidden mb-8">

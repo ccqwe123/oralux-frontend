@@ -41,7 +41,7 @@ const Feature1Page = () => {
         <div className="min-h-screen">
             {/* Hero Section */}
             <section className="py-16 md:py-20 bg-white">
-                <div className="container mx-auto px-6 max-w-7xl">
+                <div className="container mx-auto px-4 md:px-6 max-w-7xl">
                     {/* Header Content */}
                     <div className="text-center mb-12">
                         <div className="text-center mb-8">
@@ -87,7 +87,7 @@ const Feature1Page = () => {
 
             {/* User Management Section */}
             <section className="py-16 md:py-20 bg-white">
-                <div className="container mx-auto px-6 max-w-7xl">
+                <div className="container mx-auto px-4 md:px-6 max-w-7xl">
                     {/* Header Row */}
                     <div className="flex flex-col md:flex-row md:justify-between md:items-start gap-4 mb-20">
                         <h2 className="text-2xl md:text-3xl lg:text-[40px] font-semibold text-black !leading-[45px] max-w-xl">

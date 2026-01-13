@@ -28,7 +28,7 @@ const FAQSection = () => {
 
     return (
         <section className="py-20 bg-white">
-            <div className="container mx-auto px-6 max-w-7xl">
+            <div className="container mx-auto px-4 md:px-6 max-w-7xl">
                 <div className="mb-16">
                     <h2 className="text-3xl md:text-5xl font-semibold text-primary mb-4">Frequently asked questions.</h2>
                     <p className="text-black text-base font-medium">Find quick answers to the most common questions about Oralux.</p>

@@ -30,7 +30,7 @@ const EmpowermentSection = () => {
 
     return (
         <section className="py-20 bg-[#F8FAFC]">
-            <div className="container mx-auto px-6 max-w-7xl">
+            <div className="container mx-auto px-4 md:px-6 max-w-7xl">
                 {/* Header */}
                 <div className="text-center mb-16 max-w-5xl mx-auto">
                     <div className="text-center mb-8">

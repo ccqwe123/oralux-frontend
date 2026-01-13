@@ -276,9 +276,9 @@ const Header = () => {
                                 </div>
                             </li>
                             <li className="pt-2">
-                                <button className="w-full bg-[#0F6B7A] text-white px-6 py-2 rounded-full hover:bg-[#0D5A66] transition">
+                                <Link to="/book-demo" className="block w-full text-center bg-[#0F6B7A] text-white px-6 py-2 rounded-full hover:bg-[#0D5A66] transition">
                                     Book Free Demo
-                                </button>
+                                </Link>
                             </li>
                         </ul>
                     </div>

@@ -10,7 +10,7 @@ const PlatformSection = () => {
                         Features made to empower you
                     </div>
                 </div>
-                <h2 className="text-4xl md:text-6xl font-bold text-[#1A1A1A] leading-tight">
+                <h2 className="text-4xl md:text-6xl font-semibold text-[#1A1A1A] leading-tight">
                     Your Entire Clinic.<br />
                     One Platform.
                 </h2>

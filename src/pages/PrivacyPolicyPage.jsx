@@ -41,11 +41,9 @@ const PrivacyPolicy = () => {
 
     return (
         <div className="min-h-screen">
-            <Header />
-
             {/* Privacy Policy Content */}
             <section className="py-16 md:py-20 bg-white">
-                <div className="container mx-auto px-6 max-w-7xl">
+                <div className="container mx-auto px-4 md:px-6 max-w-7xl">
                     {/* Page Title */}
                     <div className="mb-4">
                         <h1 className="text-3xl md:text-4xl lg:text-5xl !leading-[64px] font-semibold text-[#1A1A1A] mb-6">

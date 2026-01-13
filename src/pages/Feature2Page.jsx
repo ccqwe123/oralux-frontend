@@ -25,7 +25,7 @@ const Feature2Page = () => {
         <div className="min-h-screen">
             {/* Hero Section */}
             <section className="pt-16 md:pt-20 bg-white">
-                <div className="container mx-auto px-6 max-w-7xl">
+                <div className="container mx-auto px-4 md:px-6 max-w-7xl">
                     {/* Header Content */}
                     <div className="text-center mb-12">
                         <div className="text-center mb-8">
@@ -52,7 +52,7 @@ const Feature2Page = () => {
 
             {/* Cost-Efficient Operations Section */}
             <section className="pb-16 md:pb-20">
-                <div className="container mx-auto px-6 max-w-7xl">
+                <div className="container mx-auto px-4 md:px-6 max-w-7xl">
                     {/* Section Header */}
                     <div className="mb-12">
                         <h2 className="text-2xl md:text-3xl lg:text-[40px] font-semibold text-black !leading-[100%] mb-8">
@@ -86,7 +86,7 @@ const Feature2Page = () => {
 
             {/* Alternating Image/Text Rows Section */}
             <section className="py-16 md:py-20 bg-white">
-                <div className="container mx-auto px-6 max-w-7xl">
+                <div className="container mx-auto px-4 md:px-6 max-w-7xl">
                     <div className="space-y-16 md:space-y-32">
                         {/* Row 1: Image Left, Text Right */}
                         <div className="flex flex-col md:flex-row items-center gap-10 md:gap-36">

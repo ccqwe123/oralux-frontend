@@ -35,7 +35,7 @@ const BookDemo = () => {
         <div className="min-h-screen">
             {/* Hero Section */}
             <section className="pt-16 md:pt-20 pb-12 bg-white">
-                <div className="container mx-auto px-6 max-w-7xl text-center">
+                <div className="container mx-auto px-4 md:px-6 max-w-7xl text-center">
                     <div className="mb-6">
                         <div className="inline-block bg-[#deecf2] text-[#0780aa] text-xs font-medium px-3 py-2 rounded-full uppercase tracking-wider">
                             GET TO KNOW ORALUX
@@ -52,7 +52,7 @@ const BookDemo = () => {
 
             {/* Form Section */}
             <section className="py-12 md:py-16 bg-white">
-                <div className="container mx-auto px-6 max-w-7xl">
+                <div className="container mx-auto px-4 md:px-6 max-w-7xl">
                     <div className="flex flex-col lg:flex-row gap-12 lg:gap-16">
                         {/* Left: Form */}
                         <div className="lg:w-1/2">
@@ -248,18 +248,33 @@ const BookDemo = () => {
                             {/* Clients */}
                             <div>
                                 <p className="text-black text-base mb-6 !leading=[38px]">Our clients</p>
-                                <div className="overflow-x-auto scrollbar-hide">
-                                    <div className="flex items-center gap-8 min-w-max">
-                                        {partners.map((partner) => (
-                                            <div key={partner.name} className="grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-300">
-                                                <img
-                                                    src={partner.logo}
-                                                    alt={partner.name}
-                                                    className="h-6 object-contain"
-                                                />
-                                            </div>
+                                <div className="w-full inline-flex flex-nowrap overflow-hidden [mask-image:_linear-gradient(to_right,transparent_0,_black_128px,_black_calc(100%-128px),transparent_100%)]">
+                                    <ul className="flex items-center justify-center md:justify-start [&_li]:mx-8 [&_img]:max-w-none animate-infinite-scroll">
+                                        {partners.map((partner, index) => (
+                                            <li key={`${partner.name}-${index}`}>
+                                                <div className="grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-300">
+                                                    <img
+                                                        src={partner.logo}
+                                                        alt={partner.name}
+                                                        className="h-6 object-contain"
+                                                    />
+                                                </div>
+                                            </li>
                                         ))}
-                                    </div>
+                                    </ul>
+                                    <ul className="flex items-center justify-center md:justify-start [&_li]:mx-8 [&_img]:max-w-none animate-infinite-scroll" aria-hidden="true">
+                                        {partners.map((partner, index) => (
+                                            <li key={`${partner.name}-duplicate-${index}`}>
+                                                <div className="grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-300">
+                                                    <img
+                                                        src={partner.logo}
+                                                        alt={partner.name}
+                                                        className="h-6 object-contain"
+                                                    />
+                                                </div>
+                                            </li>
+                                        ))}
+                                    </ul>
                                 </div>
                             </div>
                         </div>

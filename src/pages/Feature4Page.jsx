@@ -9,7 +9,7 @@ const Feature4Page = () => {
     return (
         <div className="min-h-screen">
             <section className="pt-16 md:pt-20 bg-white">
-                <div className="container mx-auto px-6 max-w-7xl">
+                <div className="container mx-auto px-4 md:px-6 max-w-7xl">
                     {/* Header Content */}
                     <div className="text-center mb-12">
                         <div className="text-center mb-8">
@@ -37,7 +37,7 @@ const Feature4Page = () => {
 
             {/* Designed for Dental Professionals Section */}
             <section className="py-16 md:py-20 bg-white">
-                <div className="container mx-auto px-6 max-w-7xl">
+                <div className="container mx-auto px-4 md:px-6 max-w-7xl">
                     {/* Section Header */}
                     <div className="mb-12">
                         <h2 className="text-2xl md:text-3xl lg:text-[40px] font-semibold text-black leading-tight mb-8">
@@ -159,7 +159,7 @@ const Feature4Page = () => {
 
             {/* How it works Section */}
             <section className="py-16 md:py-20 bg-white">
-                <div className="container mx-auto px-6 max-w-7xl">
+                <div className="container mx-auto px-4 md:px-6 max-w-7xl">
                     {/* Section Header */}
                     <div className="text-center mb-12">
                         <h2 className="text-2xl md:text-3xl lg:text-[40px] font-semibold text-black leading-tight mb-4">
@@ -214,7 +214,7 @@ const Feature4Page = () => {
 
             {/* Transform Your Clinic Section */}
             <section className="py-16 md:py-20 bg-white">
-                <div className="container mx-auto px-6 max-w-7xl">
+                <div className="container mx-auto px-4 md:px-6 max-w-7xl">
                     {/* Section Header */}
                     <div className="mb-12">
                         <h2 className="text-2xl md:text-3xl lg:text-[40px] font-semibold text-black leading-tight mb-4">

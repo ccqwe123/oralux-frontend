@@ -24,7 +24,7 @@ const FeaturesSection = () => {
                     <div className="inline-block bg-[#e7f3f7] text-[#0780aa] text-xs font-normal px-3 py-2 rounded-full uppercase tracking-wider mb-4">
                         Simplify How Your Clinic Works
                     </div>
-                    <h2 className="text-3xl md:text-5xl font-semibold text-[#2E2E2E] tracking-[100%]">
+                    <h2 className="text-3xl md:text-5xl font-semibold text-[#2E2E2E]">
                         Smarter Tools for Modern Dental Teams
                     </h2>
                 </div>

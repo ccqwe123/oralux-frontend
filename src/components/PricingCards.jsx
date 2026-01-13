@@ -3,7 +3,7 @@ import React from 'react';
 const PricingCards = () => {
     return (
         <section className="py-16 md:py-20 bg-white">
-            <div className="container mx-auto px-6 max-w-7xl">
+            <div className="container mx-auto px-4 md:px-6 max-w-7xl">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
                     {/* Radiant Plan (Popular) */}
                     <div className="group bg-white rounded-3xl p-6 relative border border-gray-200 transition-all duration-300 hover:border-[#0780AA] hover:shadow-[0px_0px_12px_0px_#A4E8FF]">
@@ -27,7 +27,7 @@ const PricingCards = () => {
                                 "Add and manage staff logins with basic permissions.",
                                 "Generate prescriptions and documents in just a click."
                             ].map((item, i) => (
-                                <li key={i} className="flex items-start gap-2 text-base font-medium tracking-[100%]">
+                                <li key={i} className="flex items-start gap-2 text-base font-medium">
                                     <svg className="w-6 h-6 text-[#1A1A1A] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
                                     </svg>
@@ -66,7 +66,7 @@ const PricingCards = () => {
                                 "Add more users and grow your team effortlessly.",
                                 "Stay on top of patient payments and billing."
                             ].map((item, i) => (
-                                <li key={i} className="flex items-start gap-2 text-base font-medium tracking-[100%]">
+                                <li key={i} className="flex items-start gap-2 text-base font-medium">
                                     <svg className="w-6 h-6 text-[#1A1A1A] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
                                     </svg>

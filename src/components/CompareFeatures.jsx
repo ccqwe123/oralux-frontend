@@ -11,6 +11,12 @@ const MobileAccordionItem = ({ item, CheckIcon }) => {
         </svg>
     );
 
+    const XIcon = () => (
+        <svg className="w-5 h-5 text-black" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+        </svg>
+    );
+
     return (
         <div className="border-b border-gray-200">
             {/* Accordion Header */}
@@ -37,11 +43,11 @@ const MobileAccordionItem = ({ item, CheckIcon }) => {
                 <div className="space-y-3 pl-0">
                     <div className="flex items-center justify-between py-2 border-t border-gray-100">
                         <span className="text-gray-600">Radiant</span>
-                        {item.radiant ? <CheckIcon /> : <span className="text-gray-300">—</span>}
+                        {item.radiant ? <CheckIcon /> : <XIcon />}
                     </div>
                     <div className="flex items-center justify-between py-2 border-t border-gray-100">
                         <span className="text-gray-600">Infinity</span>
-                        {item.infinity ? <CheckIcon /> : <span className="text-gray-300">—</span>}
+                        {item.infinity ? <CheckIcon /> : <XIcon />}
                     </div>
                 </div>
             </div>
@@ -145,13 +151,13 @@ const CompareFeatures = () => {
     ];
 
     const CheckIcon = () => (
-        <svg className="w-5 h-5 text-[#0780AA]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <svg className="w-6 h-6 text-[#0780AA]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
         </svg>
     );
 
     const XIcon = () => (
-        <svg className="w-4 h-4 text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <svg className="w-5 h-5 text-black" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
         </svg>
     );
@@ -165,7 +171,7 @@ const CompareFeatures = () => {
 
     return (
         <section className="py-20 bg-white">
-            <div className="container mx-auto px-6 max-w-7xl">
+            <div className="container mx-auto px-4 md:px-6 max-w-7xl">
                 {/* Desktop View */}
                 <div className="hidden lg:block">
                     {/* Header Row */}
@@ -196,7 +202,7 @@ const CompareFeatures = () => {
                                         <p className="text-black/60 text-base mb-9 font-normal text-left">For clinics aiming for precision and growth.</p>
                                         <div className="flex items-baseline gap-1 mb-4">
                                             <span className="text-lg font-normal">₱</span>
-                                            <span className="text-4xl font-bold text-[#1A1A1A]">999.00</span>
+                                            <span className="text-4xl font-semibold text-[#1A1A1A]">999.00</span>
                                             <span className="text-gray-500 font-normal">/month</span>
                                         </div>
                                         <button className="w-full bg-white text-[#0780AA] border border-[#0780AA] py-3 rounded-full font-medium hover:bg-gray-50 transition-colors">
@@ -210,7 +216,7 @@ const CompareFeatures = () => {
                                         <p className="text-black/60 text-base mb-9 font-normal text-left">Limitless access to all system features.</p>
                                         <div className="flex items-baseline gap-1 mb-4">
                                             <span className="text-lg font-normal">₱</span>
-                                            <span className="text-4xl font-bold text-[#1A1A1A]">1,499.00</span>
+                                            <span className="text-4xl font-semibold text-[#1A1A1A]">1,499.00</span>
                                             <span className="text-gray-500 font-normal">/month</span>
                                         </div>
                                         <button className="w-full bg-white text-[#0780AA] border border-[#0780AA] py-3 rounded-full font-medium hover:bg-gray-50 transition-colors">

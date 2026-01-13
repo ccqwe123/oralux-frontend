@@ -11,6 +11,15 @@ export default {
         darkprimary: '#035572',
         black: '#2E2E2E',
       },
+      keyframes: {
+        'infinite-scroll': {
+          from: { transform: 'translateX(0)' },
+          to: { transform: 'translateX(-100%)' },
+        }
+      },
+      animation: {
+        'infinite-scroll': 'infinite-scroll 25s linear infinite',
+      },
     },
   },
   plugins: [],

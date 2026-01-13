@@ -12,8 +12,8 @@ const HeroSection = () => {
                     </div>
 
                     {/* Main Heading */}
-                    <h1 className="text-4xl md:text-[64px] text-center text-gray-900 mb-6 leading-[64px] font-semibold tracking-[%0]">
-                        Smart Dentistry Starts<br />with Oralux
+                    <h1 className="text-4xl md:text-[64px] text-center text-gray-900 mb-6  md:leading-[64px] font-semibold tracking-[%0] max-w-[300px] md:max-w-[840px] mx-auto">
+                        Smart Dentistry Starts with Oralux
                     </h1>
 
                     {/* Subheading */}

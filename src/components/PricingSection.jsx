@@ -3,7 +3,7 @@ import React from 'react';
 const PricingSection = () => {
     return (
         <section className="py-20 bg-white">
-            <div className="container mx-auto px-6 max-w-7xl">
+            <div className="container mx-auto px-4 max-w-7xl">
                 {/* Header Section */}
                 <div className="flex flex-col lg:flex-row justify-between items-start lg:items-end mb-16 gap-8">
                     <div>
@@ -59,7 +59,7 @@ const PricingSection = () => {
                                 "Add and manage staff logins with basic permissions.",
                                 "Generate prescriptions and documents in just a click."
                             ].map((item, i) => (
-                                <li key={i} className="flex items-start gap-2 text-base font-medium tracking-[100%]">
+                                <li key={i} className="flex items-start gap-2 text-base font-medium">
                                     <svg className="w-6 h-6 text-[#1A1A1A] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
                                     </svg>
@@ -98,7 +98,7 @@ const PricingSection = () => {
                                 "Add more users and grow your team effortlessly.",
                                 "Stay on top of patient payments and billing."
                             ].map((item, i) => (
-                                <li key={i} className="flex items-start gap-2 text-base font-medium tracking-[100%]">
+                                <li key={i} className="flex items-start gap-2 text-base font-medium">
                                     <svg className="w-6 h-6 text-[#1A1A1A] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
                                     </svg>

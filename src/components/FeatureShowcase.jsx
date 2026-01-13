@@ -51,9 +51,9 @@ const FeatureShowcase = () => {
 
     return (
         <section className="py-20 bg-white">
-            <div className="container mx-auto px-6 max-w-7xl">
+            <div className="container mx-auto px-4 md:px-6 max-w-7xl">
                 {/* Main Heading - Full Width above columns */}
-                <h2 className="text-3xl md:text-5xl font-bold text-[#1A1A1A] leading-tight mb-20 text-left">
+                <h2 className="text-3xl md:text-5xl font-semibold text-[#1A1A1A] leading-tight mb-20 text-left">
                     Simplify,<br />
                     collaborate, and<br />
                     grow your practice.
@@ -80,7 +80,7 @@ const FeatureShowcase = () => {
                                             }
                                         }}
                                     >
-                                        <h3 className={`text-xl font-bold mb-3 ${activeIndex === index ? 'text-primary' : 'text-gray-400'
+                                        <h3 className={`text-xl font-semibold mb-3 ${activeIndex === index ? 'text-primary' : 'text-gray-400'
                                             }`}>
                                             {feature.title}
                                         </h3>
@@ -133,7 +133,7 @@ const FeatureShowcase = () => {
                             </div>
 
                             {/* Content */}
-                            <h3 className="text-primary text-xl font-bold mb-3">
+                            <h3 className="text-primary text-xl font-semibold mb-3">
                                 {feature.title}
                             </h3>
                             <p className="text-gray-500 text-sm leading-relaxed mb-4">

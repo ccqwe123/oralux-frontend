@@ -3,7 +3,7 @@ import React from 'react';
 const EfficiencySection = () => {
     return (
         <section className="py-20 bg-white">
-            <div className="container mx-auto px-6 max-w-7xl">
+            <div className="container mx-auto px-4 md:px-6 max-w-7xl">
                 {/* Dark Banner */}
                 <div className="bg-darkprimary rounded-3xl p-4 py-10 md:p-10 flex flex-col md:flex-row justify-between items-start md:items-center mb-24 relative overflow-hidden text-left">
                     <div className="max-w-3xl z-10 mb-8 md:mb-0">
