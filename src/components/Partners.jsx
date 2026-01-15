@@ -29,6 +29,7 @@ const Partners = () => {
                                         src={partner.logo}
                                         alt={partner.name}
                                         className="h-6 md:h-8 object-contain"
+                                        draggable={false}
                                     />
                                 </div>
                             </li>
@@ -42,6 +43,7 @@ const Partners = () => {
                                         src={partner.logo}
                                         alt={partner.name}
                                         className="h-6 md:h-8 object-contain"
+                                        draggable={false}
                                     />
                                 </div>
                             </li>

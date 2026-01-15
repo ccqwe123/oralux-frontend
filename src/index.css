@@ -4,6 +4,7 @@
 @tailwind components;
 @tailwind utilities;
 
+html,
 body {
     overflow-x: hidden;
 }
@@ -34,4 +35,12 @@ body {
     .scrollbar-hide::-webkit-scrollbar {
         display: none;
     }
+}
+
+.drag-none {
+    user-select: none;
+    -webkit-user-drag: none;
+    -khtml-user-drag: none;
+    -moz-user-drag: none;
+    -o-user-drag: none;
 }

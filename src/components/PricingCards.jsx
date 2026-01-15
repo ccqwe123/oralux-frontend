@@ -2,7 +2,7 @@ import React from 'react';
 
 const PricingCards = () => {
     return (
-        <section className="py-16 md:py-20 bg-white">
+        <section className="bg-white">
             <div className="container mx-auto px-4 md:px-6 max-w-7xl">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
                     {/* Radiant Plan (Popular) */}

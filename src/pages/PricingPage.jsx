@@ -1,4 +1,5 @@
-import React from 'react';
+import React, { useState } from 'react';
+import VideoModal from '../components/VideoModal';
 import PricingCards from '../components/PricingCards';
 import CompareFeatures from '../components/CompareFeatures';
 import Partners from '../components/Partners';
@@ -8,6 +9,11 @@ import { Link } from 'react-router-dom';
 
 const PricingPage = () => {
     usePageTitle('Pricing');
+    const [isVideoOpen, setIsVideoOpen] = useState(false);
+
+    const handleOpenVideo = () => setIsVideoOpen(true);
+    const handleCloseVideo = () => setIsVideoOpen(false);
+
     return (
         <div className="min-h-screen">
             <section className="py-20 bg-white">
@@ -35,7 +41,7 @@ const PricingPage = () => {
                             <span className="text-[#979797] text-sm font-normal">1,020+ Reviews</span>
                         </div>
 
-                        <button className="bg-[#0780AA] text-white px-8 py-3 rounded-full font-medium text-lg flex items-center gap-4 hover:bg-[#066c90] transition-colors mx-auto">
+                        <button onClick={() => document.getElementById('compare').scrollIntoView({ behavior: 'smooth' })} className="bg-[#0780AA] text-white px-8 py-3 rounded-full font-medium text-lg flex items-center gap-4 hover:bg-[#066c90] transition-colors mx-auto">
                             Compare plan features
                             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
                                 <path d="M1 8L8 15M8 15L15 8M8 15V1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
@@ -60,10 +66,13 @@ const PricingPage = () => {
                             Get a closer look at how Oralux helps streamline your workflow and improve patient care.
                         </p>
                         <div className="flex justify-center flex-col md:flex-row gap-3 md:gap-4">
-                            <Link to="/book-demo" className="bg-primary text-white py-3 px-6 rounded-full font-medium flex items-center justify-center gap-2 hover:bg-opacity-90 transition-all text-base md:text-lg">
+                            <Link to="/book-demo" className="bg-primary text-white py-3 px-6 rounded-full font-medium flex items-center justify-center gap-2 hover:bg-[#066c90] transition-all text-base md:text-lg">
                                 Book a demo
                             </Link>
-                            <button className="bg-transparent border border-primary text-primary px-6 md:px-8 py-3 rounded-full hover:bg-primary hover:text-white transition flex items-center justify-center gap-2 shadow-lg text-base md:text-lg">
+                            <button
+                                onClick={handleOpenVideo}
+                                className="bg-transparent border border-primary text-primary px-6 md:px-8 py-3 rounded-full hover:bg-primary hover:text-white transition flex items-center justify-center gap-2 shadow-lg text-base md:text-lg"
+                            >
                                 Watch How Oralux Works
                                 <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <circle cx="12" cy="12" r="10" strokeWidth="2"></circle>
@@ -78,6 +87,12 @@ const PricingPage = () => {
             <CompareFeatures />
 
             <Footer />
+
+            <VideoModal
+                isOpen={isVideoOpen}
+                onClose={handleCloseVideo}
+                videoSrc="/videos/oralux.mp4"
+            />
         </div>
     );
 };

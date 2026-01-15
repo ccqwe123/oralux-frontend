@@ -49,10 +49,10 @@ const Feature1Page = () => {
                                 ORALUX FLAGSHIP FEATURES
                             </div>
                         </div>
-                        <h1 className="text-[32px] md:text-5xl lg:text-[64px] font-semibold text-[#1A1A1A] mb-6 leading-[36px] md:leading-[64px]">
+                        <h1 className="text-4xl lg:text-[64px] font-semibold text-[#1A1A1A] mb-6 !leading-[1.2] lg:leading-[36px] md:leading-[64px]">
                             Manage and Edit Users<br className="hidden md:block" /> Effortlessly
                         </h1>
-                        <p className="text-[#2E2E2E] text-base md:text-lg max-w-3xl mx-auto leading-[100%]">
+                        <p className="text-black text-base md:text-lg max-w-3xl mx-auto !leading-[1.2] lg:leading-[100%]">
                             Stay organized with Oralux User Management. Quickly view, update, and control access for Dentists, Admins, Patients, and Staff—all in one secure dashboard.
                         </p>
                     </div>
@@ -60,7 +60,7 @@ const Feature1Page = () => {
                     {/* Image Placeholder - Full width on mobile */}
                     <div className="mb-16 md:mb-20 -mx-6 md:mx-0">
                         <div className="bg-[#E5E5E5] md:rounded-3xl aspect-video flex items-center justify-center relative overflow-hidden">
-                            <img src="/images/heroplaceholder.png" className="w-full" />
+                            <img src="/images/heroplaceholder.png" draggable={false} className="w-full" />
                         </div>
                     </div>
 
@@ -72,11 +72,11 @@ const Feature1Page = () => {
                                     <div className="text-[#1A1A1A]">
                                         {feature.icon}
                                     </div>
-                                    <h3 className="text-lg font-semibold text-[#1A1A1A]">
+                                    <h3 className="text-base lg:text-lg font-semibold text-[#1A1A1A]">
                                         {feature.title}
                                     </h3>
                                 </div>
-                                <p className="text-gray-500 text-sm leading-relaxed">
+                                <p className="text-gray-500 text-base lg:text-sm leading-relaxed">
                                     {feature.description}
                                 </p>
                             </div>
@@ -90,7 +90,7 @@ const Feature1Page = () => {
                 <div className="container mx-auto px-4 md:px-6 max-w-7xl">
                     {/* Header Row */}
                     <div className="flex flex-col md:flex-row md:justify-between md:items-start gap-4 mb-20">
-                        <h2 className="text-2xl md:text-3xl lg:text-[40px] font-semibold text-black !leading-[45px] max-w-xl">
+                        <h2 className="text-[32px] lg:text-[40px] font-semibold text-black !leading-[1.2] lg:leading-[45px] max-w-xl">
                             Fast-track your clinic's user management.
                         </h2>
                         <p className="text-black text-sm md:text-lg max-w-sm md:text-right">
@@ -103,19 +103,19 @@ const Feature1Page = () => {
                         {/* Row 1: 40% / 60% */}
                         <div className="flex flex-col md:flex-row gap-6">
                             <div className="md:w-[45%] rounded-2xl overflow-hidden aspect-video bg-[#E5E5E5]">
-                                <img src="/images/heroplaceholder.png" alt="Feature 1" className="w-full h-full object-cover" />
+                                <img src="/images/heroplaceholder.png" draggable={false} alt="Feature 1" className="w-full h-full object-cover" />
                             </div>
                             <div className="md:w-[55%] rounded-2xl overflow-hidden aspect-video bg-[#E5E5E5]">
-                                <img src="/images/heroplaceholder.png" alt="Feature 2" className="w-full h-full object-cover" />
+                                <img src="/images/heroplaceholder.png" draggable={false} alt="Feature 2" className="w-full h-full object-cover" />
                             </div>
                         </div>
                         {/* Row 2: 60% / 40% */}
                         <div className="flex flex-col md:flex-row gap-6">
                             <div className="md:w-[55%] rounded-2xl overflow-hidden aspect-video bg-[#E5E5E5]">
-                                <img src="/images/heroplaceholder.png" alt="Feature 3" className="w-full h-full object-cover" />
+                                <img src="/images/heroplaceholder.png" draggable={false} alt="Feature 3" className="w-full h-full object-cover" />
                             </div>
                             <div className="md:w-[45%] rounded-2xl overflow-hidden aspect-video bg-[#E5E5E5]">
-                                <img src="/images/heroplaceholder.png" alt="Feature 4" className="w-full h-full object-cover" />
+                                <img src="/images/heroplaceholder.png" draggable={false} alt="Feature 4" className="w-full h-full object-cover" />
                             </div>
                         </div>
                     </div>

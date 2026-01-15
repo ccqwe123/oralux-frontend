@@ -22,7 +22,7 @@ const AboutUs = () => {
                         {/* Right Image - 544x419 */}
                         <div className="md:w-1/2 flex justify-end">
                             <div className="rounded-2xl overflow-hidden bg-[#E5E5E5] w-full md:w-[544px] md:h-[419px]">
-                                <img src="/images/heroplaceholder.png" alt="About Oralux" className="w-full h-full object-cover" />
+                                <img src="/images/heroplaceholder.png" draggable={false} alt="About Oralux" className="w-full h-full object-cover" />
                             </div>
                         </div>
                     </div>
@@ -40,16 +40,16 @@ const AboutUs = () => {
                     {/* 2x2 Image Grid - 608x436 each */}
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
                         <div className="rounded-2xl overflow-hidden bg-[#E5E5E5] w-full md:h-[436px]">
-                            <img src="/images/heroplaceholder.png" alt="About 1" className="w-full h-full object-cover" />
+                            <img src="/images/heroplaceholder.png" draggable={false} alt="About 1" className="w-full h-full object-cover" />
                         </div>
                         <div className="rounded-2xl overflow-hidden bg-[#E5E5E5] w-full md:h-[436px]">
-                            <img src="/images/heroplaceholder.png" alt="About 2" className="w-full h-full object-cover" />
+                            <img src="/images/heroplaceholder.png" draggable={false} alt="About 2" className="w-full h-full object-cover" />
                         </div>
                         <div className="rounded-2xl overflow-hidden bg-[#E5E5E5] w-full md:h-[436px]">
-                            <img src="/images/heroplaceholder.png" alt="About 3" className="w-full h-full object-cover" />
+                            <img src="/images/heroplaceholder.png" draggable={false} alt="About 3" className="w-full h-full object-cover" />
                         </div>
                         <div className="rounded-2xl overflow-hidden bg-[#E5E5E5] w-full md:h-[436px]">
-                            <img src="/images/heroplaceholder.png" alt="About 4" className="w-full h-full object-cover" />
+                            <img src="/images/heroplaceholder.png" draggable={false} alt="About 4" className="w-full h-full object-cover" />
                         </div>
                     </div>
                 </div>
@@ -76,7 +76,7 @@ const AboutUs = () => {
 
                     {/* Wide Image */}
                     <div className="rounded-2xl overflow-hidden bg-[#E5E5E5] w-full aspect-[2/1]">
-                        <img src="/images/heroplaceholder.png" alt="About Oralux CTA" className="w-full h-full object-cover" />
+                        <img src="/images/heroplaceholder.png" draggable={false} alt="About Oralux CTA" className="w-full h-full object-cover" />
                     </div>
                 </div>
             </section>

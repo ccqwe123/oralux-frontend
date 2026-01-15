@@ -1,4 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
+import LazyImage from './LazyImage';
+import { Link } from 'react-router-dom';
 
 const FeatureShowcase = () => {
     const [activeIndex, setActiveIndex] = useState(0);
@@ -8,24 +10,27 @@ const FeatureShowcase = () => {
         {
             title: "Patient Management",
             description: "Unlimited patient records, digital charting, medical history, treatment records, SOA, documents & prescriptions.",
-            link: "#"
+            link: "#",
+            path: "/images/pos_patients.png"
         },
         {
             title: "Appointments & Scheduling",
             description: "Online booking, smart calender, daily waitlist, SMS/Email notifications.",
-            link: "#"
+            link: "#",
+            path: "/images/product.png"
         },
         {
             title: "Finance & Inventory",
             description: "Billing, payments, expenses, financial reports, cash flow, inventory management, stock tracking.",
-            link: "#"
+            link: "#",
+            path: "/images/product.png"
         }
     ];
 
     useEffect(() => {
         const observerOptions = {
             root: null,
-            rootMargin: '-50% 0px -50% 0px', // Trigger when image is in the middle of viewport
+            rootMargin: '-40% 0px -40% 0px', // Trigger when image is in the middle of viewport
             threshold: 0
         };
 
@@ -50,10 +55,10 @@ const FeatureShowcase = () => {
     }, []);
 
     return (
-        <section className="py-20 bg-white">
+        <section className="py-[60px] md:py-20 bg-white">
             <div className="container mx-auto px-4 md:px-6 max-w-7xl">
                 {/* Main Heading - Full Width above columns */}
-                <h2 className="text-3xl md:text-5xl font-semibold text-[#1A1A1A] leading-tight mb-20 text-left">
+                <h2 className="text-[32px] lg:text-[64px] font-semibold text-[#1A1A1A] !leading-[1.2] md:!leading-tight mb-6 md:mb-20 text-left">
                     Simplify,<br />
                     collaborate, and<br />
                     grow your practice.
@@ -80,7 +85,7 @@ const FeatureShowcase = () => {
                                             }
                                         }}
                                     >
-                                        <h3 className={`text-xl font-semibold mb-3 ${activeIndex === index ? 'text-primary' : 'text-gray-400'
+                                        <h3 className={`text-[32px] font-semibold mb-3 ${activeIndex === index ? 'text-primary' : 'text-gray-400'
                                             }`}>
                                             {feature.title}
                                         </h3>
@@ -88,15 +93,15 @@ const FeatureShowcase = () => {
                                         {/* Show description only if active */}
                                         <div className={`overflow-hidden transition-all duration-300 ${activeIndex === index ? 'max-h-40 opacity-100' : 'max-h-0 opacity-0'
                                             }`}>
-                                            <p className="text-gray-500 text-sm leading-relaxed mb-4">
+                                            <p className="text-gray-500 text-base lg:text-lg leading-relaxed mb-4">
                                                 {feature.description}
                                             </p>
-                                            <a href={feature.link} className="text-primary text-sm font-semibold flex items-center hover:underline">
+                                            {/* <Link to={feature.link} className="text-primary text-sm font-semibold inline-flex items-center hover:underline">
                                                 Learn more
                                                 <svg className="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                                                 </svg>
-                                            </a>
+                                            </Link> */}
                                         </div>
                                     </div>
                                 ))}
@@ -106,15 +111,16 @@ const FeatureShowcase = () => {
 
                     {/* Right Column - Scrolling Images */}
                     <div className="w-2/3 space-y-24 pt-8 relative lg:pl-24">
-                        {features.map((_, index) => (
+                        {features.map((feature, index) => (
                             <div
                                 key={index}
                                 ref={el => imageRefs.current[index] = el}
                                 data-index={index}
-                                className="relative w-[170%] -mr-[50%]"
+                                className="relative"
+                                style={{ width: 'calc(100% + 50vw - 50px)', maxWidth: 'calc(100% + 50vw - 50px)' }}
                             >
                                 <div className="bg-gray-50 rounded-xl overflow-hidden border border-[#D7D7D7]">
-                                    <img src="/images/product.png" alt="Dashboard Preview" className="w-full h-auto" />
+                                    <img src={feature.path} alt="Dashboard Preview" className="w-full h-auto" />
                                 </div>
                             </div>
                         ))}
@@ -128,7 +134,7 @@ const FeatureShowcase = () => {
                             {/* Image - Full Width, No Overflow */}
                             <div className="w-full mb-6">
                                 <div className="bg-gray-50 rounded-xl overflow-hidden border border-[#D7D7D7]">
-                                    <img src="/images/product.png" alt={feature.title} className="w-full h-auto" />
+                                    <LazyImage src="/images/product.png" alt={feature.title} className="w-full aspect-video" />
                                 </div>
                             </div>
 
@@ -139,12 +145,12 @@ const FeatureShowcase = () => {
                             <p className="text-gray-500 text-sm leading-relaxed mb-4">
                                 {feature.description}
                             </p>
-                            <a href={feature.link} className="text-primary text-sm font-semibold flex items-center hover:underline">
+                            <Link to={feature.link} className="text-primary text-sm font-semibold inline-flex items-center hover:underline">
                                 Learn more
                                 <svg className="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                                 </svg>
-                            </a>
+                            </Link>
                         </div>
                     ))}
                 </div>

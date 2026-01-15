@@ -33,10 +33,10 @@ const Feature2Page = () => {
                                 ORALUX FLAGSHIP FEATURES
                             </div>
                         </div>
-                        <h1 className="text-[32px] md:text-5xl lg:text-[64px] font-semibold text-[#1A1A1A] mb-6 leading-[36px] md:leading-[64px]">
+                        <h1 className="text-4xl lg:text-[64px] font-semibold text-[#1A1A1A] mb-6 !leading-[1.2] lg:leading-[64px]">
                             Smarter Financial Management<br className="hidden md:block" /> With Oralux
                         </h1>
-                        <p className="text-[#2E2E2E] text-base md:text-lg max-w-3xl mx-auto leading-relaxed">
+                        <p className="text-[#2E2E2E] text-base lg:text-lg max-w-3xl mx-auto !leading-[1.2] lg:leading-[100%]">
                             Make smarter financial decisions with clear expense summaries and daily cost insights that show exactly where your clinic's money is going.
                         </p>
                     </div>
@@ -44,7 +44,7 @@ const Feature2Page = () => {
                     {/* Image Placeholder - Full width on mobile */}
                     <div className="mb-16 md:mb-20 -mx-6 md:mx-0">
                         <div className="bg-[#E5E5E5] md:rounded-3xl aspect-video flex items-center justify-center relative overflow-hidden">
-                            <img src="/images/heroplaceholder.png" className="w-full h-full object-cover" alt="Financial Management" />
+                            <img src="/images/heroplaceholder.png" draggable={false} className="w-full h-full object-cover" alt="Financial Management" />
                         </div>
                     </div>
                 </div>
@@ -55,10 +55,10 @@ const Feature2Page = () => {
                 <div className="container mx-auto px-4 md:px-6 max-w-7xl">
                     {/* Section Header */}
                     <div className="mb-12">
-                        <h2 className="text-2xl md:text-3xl lg:text-[40px] font-semibold text-black !leading-[100%] mb-8">
+                        <h2 className="text-[32px] lg:text-[40px] font-semibold text-black !leading-[1.2] lg:leading-[40px] mb-8">
                             A Complete System for Cost-Efficient Clinic Operations
                         </h2>
-                        <p className="text-black text-base md:text-[24px] !leading-[120%] max-w-[1100px]">
+                        <p className="text-black text-base lg:text-[24px] !leading-[120%] max-w-[1100px]">
                             Oralux gives you a clear overview of where every peso goes, making it easy to keep your clinic's finances organized and under control.
                         </p>
                     </div>
@@ -75,8 +75,8 @@ const Feature2Page = () => {
                                 </div>
                                 {/* Content */}
                                 <div>
-                                    <h3 className="text-primary font-semibold text-[24px] !leading-[100%] mb-3">{feature.title}</h3>
-                                    <p className="text-[#2E2E2E99] text-[24px] !leading-[100%]">{feature.description}</p>
+                                    <h3 className="text-primary font-semibold text-base !leading-[100%] mb-3 lg:text-lg">{feature.title}</h3>
+                                    <p className="text-[#2E2E2E99] text-base !leading-[100%] lg:text-[24px]">{feature.description}</p>
                                 </div>
                             </div>
                         ))}
@@ -92,7 +92,7 @@ const Feature2Page = () => {
                         <div className="flex flex-col md:flex-row items-center gap-10 md:gap-36">
                             <div className="w-full md:w-auto flex-shrink-0">
                                 <div className="rounded-2xl overflow-hidden bg-[#E5E5E5] w-full md:w-[553px] h-auto md:h-[436px]">
-                                    <img src="/images/heroplaceholder.png" alt="Expense Visibility" className="w-full h-full object-cover" />
+                                    <img src="/images/heroplaceholder.png" draggable={false} alt="Expense Visibility" className="w-full h-full object-cover" />
                                 </div>
                             </div>
                             <div className="flex-1">
@@ -117,7 +117,7 @@ const Feature2Page = () => {
                             </div>
                             <div className="w-full md:w-auto flex-shrink-0">
                                 <div className="rounded-2xl overflow-hidden bg-[#E5E5E5] w-full md:w-[553px] h-auto md:h-[436px]">
-                                    <img src="/images/heroplaceholder.png" alt="Automated Summaries" className="w-full h-full object-cover" />
+                                    <img src="/images/heroplaceholder.png" draggable={false} alt="Automated Summaries" className="w-full h-full object-cover" />
                                 </div>
                             </div>
                         </div>
@@ -126,7 +126,7 @@ const Feature2Page = () => {
                         <div className="flex flex-col md:flex-row items-center gap-10 md:gap-24">
                             <div className="w-full md:w-auto flex-shrink-0">
                                 <div className="rounded-2xl overflow-hidden bg-[#E5E5E5] w-full md:w-[553px] h-auto md:h-[436px]">
-                                    <img src="/images/heroplaceholder.png" alt="Cost Forecasting" className="w-full h-full object-cover" />
+                                    <img src="/images/heroplaceholder.png" draggable={false} alt="Cost Forecasting" className="w-full h-full object-cover" />
                                 </div>
                             </div>
                             <div className="flex-1">

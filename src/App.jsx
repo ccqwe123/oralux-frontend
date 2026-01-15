@@ -14,6 +14,7 @@ import AboutUsPage from './pages/AboutUsPage';
 import FaqPage from './pages/FaqPage';
 import BookDemoPage from './pages/BookDemoPage';
 import PrivacyPolicyPage from './pages/PrivacyPolicyPage';
+import WhyOraluxPage from './pages/WhyOraluxPage';
 
 function AnimatedRoutes() {
   const location = useLocation();
@@ -32,6 +33,7 @@ function AnimatedRoutes() {
         <Route path="/faq" element={<PageTransition><FaqPage /></PageTransition>} />
         <Route path="/book-demo" element={<PageTransition><BookDemoPage /></PageTransition>} />
         <Route path="/privacy-policy" element={<PageTransition><PrivacyPolicyPage /></PageTransition>} />
+        <Route path="/why-oralux" element={<PageTransition><WhyOraluxPage /></PageTransition>} />
       </Routes>
     </AnimatePresence>
   );
@@ -41,7 +43,7 @@ function App() {
   return (
     <BrowserRouter>
       <ScrollToTop />
-      <div className="min-h-screen">
+      <div className="min-h-screen select-none drag-none">
         <Header />
         <AnimatedRoutes />
       </div>

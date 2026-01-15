@@ -257,6 +257,7 @@ const BookDemo = () => {
                                                         src={partner.logo}
                                                         alt={partner.name}
                                                         className="h-6 object-contain"
+                                                        draggable={false}
                                                     />
                                                 </div>
                                             </li>
@@ -270,6 +271,7 @@ const BookDemo = () => {
                                                         src={partner.logo}
                                                         alt={partner.name}
                                                         className="h-6 object-contain"
+                                                        draggable={false}
                                                     />
                                                 </div>
                                             </li>

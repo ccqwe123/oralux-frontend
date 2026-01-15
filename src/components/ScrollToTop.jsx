@@ -8,7 +8,7 @@ const ScrollToTop = () => {
         // Small delay to let the fade out animation complete first
         const timer = setTimeout(() => {
             window.scrollTo(0, 0);
-        }, 400);
+        }, 300);
 
         return () => clearTimeout(timer);
     }, [pathname]);

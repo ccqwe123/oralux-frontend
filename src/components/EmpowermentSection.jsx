@@ -1,4 +1,6 @@
 import React from 'react';
+import LazyImage from './LazyImage';
+import { Link } from 'react-router-dom';
 
 const EmpowermentSection = () => {
     const cards = [
@@ -29,7 +31,7 @@ const EmpowermentSection = () => {
     ];
 
     return (
-        <section className="py-20 bg-[#F8FAFC]">
+        <section className="py-16 lg:py-20 bg-[#F8FAFC]">
             <div className="container mx-auto px-4 md:px-6 max-w-7xl">
                 {/* Header */}
                 <div className="text-center mb-16 max-w-5xl mx-auto">
@@ -38,13 +40,13 @@ const EmpowermentSection = () => {
                             Include them, every step of the way.
                         </div>
                     </div>
-                    <h2 className="text-3xl md:text-5xl font-semibold text-[#2E2E2E] leading-tight mb-6">
+                    <h2 className="text-[32px] lg:text-5xl font-semibold text-[#2E2E2E] !leading-[1.2] md:!leading-tight mb-6">
                         Built to support your entire dental practice
                     </h2>
                     <p className="text-base font-normal text-[#2E2E2E] mb-8">
                         Streamline workflows, improve efficiency, and elevate the way your clinic delivers care.
                     </p>
-                    <button className="bg-primary text-white p-[6px] pl-4 rounded-full font-medium flex items-center gap-2 hover:bg-opacity-90 transition-all text-lg mx-auto">
+                    <Link to="/book-demo" className="bg-primary text-white p-[6px] pl-4 rounded-full font-medium inline-flex items-center gap-2 hover:bg-[#066c90] transition-all text-lg mx-auto">
                         Learn More
                         <div className="bg-white rounded-full p-3">
                             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -52,19 +54,19 @@ const EmpowermentSection = () => {
                             </svg>
 
                         </div>
-                    </button>
+                    </Link>
                 </div>
 
                 {/* Cards Container - Horizontal scroll on mobile, grid on desktop */}
-                <div className="flex md:grid md:grid-cols-2 lg:grid-cols-4 gap-6 overflow-x-auto md:overflow-visible scrollbar-hide pb-4 md:pb-0 -mx-6 px-6 md:mx-0 md:px-0">
+                <div className="flex md:grid md:grid-cols-2 lg:grid-cols-4 gap-6 overflow-x-auto md:overflow-visible scrollbar-hide pb-4 md:pb-0 -mx-4 px-4 md:mx-0 md:px-0">
                     {cards.map((card, index) => (
                         <div key={index} className="p-2 rounded-3xl bg-[#d7e1ed] flex-shrink-0 w-[280px] md:w-auto">
-                            <div className="bg-white rounded-3xl p-2 drop-shadow-xl transition-shadow h-full">
-                                <div className="mb-3 rounded-2xl overflow-hidden aspect-[4/3] w-full h-[260px]">
-                                    <img
+                            <div className="bg-white rounded-2xl p-2 drop-shadow-xl transition-shadow h-full">
+                                <div className="mb-3 rounded-lg overflow-hidden aspect-[4/3] w-full h-[260px]">
+                                    <LazyImage
                                         src={card.image}
                                         alt={card.alt}
-                                        className="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-500"
+                                        className="w-full h-full hover:scale-105 transition-transform duration-500"
                                     />
                                 </div>
                                 <div className="text-center">

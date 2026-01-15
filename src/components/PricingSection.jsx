@@ -1,8 +1,9 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 
 const PricingSection = () => {
     return (
-        <section className="py-20 bg-white">
+        <section className="py-16 lg:py-20 bg-white">
             <div className="container mx-auto px-4 max-w-7xl">
                 {/* Header Section */}
                 <div className="flex flex-col lg:flex-row justify-between items-start lg:items-end mb-16 gap-8">
@@ -11,7 +12,7 @@ const PricingSection = () => {
                             <div className="inline-block bg-[#deecf2] text-[#0780aa] text-xs font-normal px-3 py-2 rounded-full uppercase tracking-wider mb-6">
                                 Our Plans & Pricing
                             </div>
-                            <h2 className="text-4xl md:text-5xl font-semibold text-[#2E2E2E] mb-6 leading-tight">
+                            <h2 className="text-[32px] lg:text-5xl font-semibold text-[#2E2E2E] mb-6 !leading-[1.2] md:leading-tight">
                                 Simple terms. No hidden fees.
                             </h2>
                         </div>
@@ -22,7 +23,7 @@ const PricingSection = () => {
                         </div>
                     </div>
                     <div className="shrink-0">
-                        <button className="bg-primary text-white p-[6px] pl-4 rounded-full font-normal flex items-center gap-2 hover:bg-opacity-90 transition-all text-lg">
+                        <Link to="/pricing" draggable={false} className="bg-primary text-white p-[6px] pl-4 rounded-full font-normal flex items-center gap-2 hover:bg-[#066c90] transition-all text-lg">
                             View Plans & Pricing
                             <div className="bg-white rounded-full p-3">
                                 <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -30,7 +31,7 @@ const PricingSection = () => {
                                 </svg>
 
                             </div>
-                        </button>
+                        </Link>
                     </div>
                 </div>
 

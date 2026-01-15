@@ -1,0 +1,14 @@
+sudo nano /var/www/oralux_landing/dist/.htaccess
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+  RewriteRule ^index\.html$ - [L]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule . /index.html [L]
+</IfModule>
+
+
+sudo chown -R www-data:www-data /var/www/oralux_landing
+sudo chmod -R 755 /var/www/oralux_landing

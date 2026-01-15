@@ -17,7 +17,7 @@ const Feature3Page = () => {
                                 ORALUX FLAGSHIP FEATURES
                             </div>
                         </div>
-                        <h1 className="text-[32px] md:text-5xl lg:text-[64px] max-w-2xl mx-auto font-semibold text-[#1A1A1A] mb-6 leading-[36px] md:leading-[64px]">
+                        <h1 className="text-4xl md:text-5xl lg:text-[64px] max-w-2xl mx-auto font-semibold text-[#1A1A1A] mb-6 leading-[36px] md:leading-[64px]">
                             Online Appointment possible With Oralux
                         </h1>
                         <p className="text-[#2E2E2E] text-base md:text-lg max-w-3xl mx-auto leading-relaxed">
@@ -28,7 +28,7 @@ const Feature3Page = () => {
                     {/* Image Placeholder - Full width on mobile */}
                     <div className="mb-16 md:mb-20 -mx-6 md:mx-0">
                         <div className="bg-[#E5E5E5] md:rounded-3xl aspect-video flex items-center justify-center relative overflow-hidden">
-                            <img src="/images/heroplaceholder.png" className="w-full h-full object-cover" alt="Financial Management" />
+                            <img src="/images/heroplaceholder.png" draggable={false} className="w-full h-full object-cover" alt="Financial Management" />
                         </div>
                     </div>
                 </div>
@@ -39,7 +39,7 @@ const Feature3Page = () => {
                 <div className="container mx-auto px-4 md:px-6 max-w-7xl">
                     {/* Section Header */}
                     <div className="text-center mb-12">
-                        <h2 className="text-2xl md:text-3xl lg:text-[40px] font-semibold text-black leading-tight mb-4">
+                        <h2 className="text-[32px] lg:text-[40px] font-semibold text-black !leading-[1.2] lg:leading-[40px] mb-4">
                             Convenient Booking Anytime
                         </h2>
                         <p className="text-black/70 text-base md:text-lg">
@@ -52,7 +52,7 @@ const Feature3Page = () => {
                         {/* Row 1: Quick Scheduling */}
                         <div className="border border-gray-200 rounded-2xl overflow-hidden">
                             <div className="flex flex-col md:flex-row">
-                                <div className="flex-1 p-8 md:p-8 flex flex-col justify-start">
+                                <div className="flex-1 p-6 lg:p-8 flex flex-col justify-start">
                                     <h3 className="text-xl md:text-[24px] font-semibold text-black !leading-[100%] tracking-[-3%] mb-5">
                                         Quick Scheduling
                                     </h3>
@@ -62,7 +62,7 @@ const Feature3Page = () => {
                                 </div>
                                 <div className="w-full md:w-1/2 flex-shrink-0">
                                     <div className="bg-[#E5E5E5] h-64 md:h-full">
-                                        <img src="/images/heroplaceholder.png" alt="Quick Scheduling" className="w-full h-full object-cover" />
+                                        <img src="/images/heroplaceholder.png" draggable={false} alt="Quick Scheduling" className="w-full h-full object-cover" />
                                     </div>
                                 </div>
                             </div>
@@ -71,7 +71,7 @@ const Feature3Page = () => {
                         {/* Row 2: Automated Reminders */}
                         <div className="border border-gray-200 rounded-2xl overflow-hidden">
                             <div className="flex flex-col md:flex-row">
-                                <div className="flex-1 p-8 md:p-8 flex flex-col justify-start">
+                                <div className="flex-1 p-6 lg:p-8 flex flex-col justify-start">
                                     <h3 className="text-xl md:text-[24px] font-semibold text-black !leading-[100%] tracking-[-3%] mb-5">
                                         Automated Reminders
                                     </h3>
@@ -81,7 +81,7 @@ const Feature3Page = () => {
                                 </div>
                                 <div className="w-full md:w-1/2 flex-shrink-0">
                                     <div className="bg-[#E5E5E5] h-64 md:h-full">
-                                        <img src="/images/heroplaceholder.png" alt="Automated Reminders" className="w-full h-full object-cover" />
+                                        <img src="/images/heroplaceholder.png" draggable={false} alt="Automated Reminders" className="w-full h-full object-cover" />
                                     </div>
                                 </div>
                             </div>
@@ -90,7 +90,7 @@ const Feature3Page = () => {
                         {/* Row 3: Instant Confirmations */}
                         <div className="border border-gray-200 rounded-2xl overflow-hidden">
                             <div className="flex flex-col md:flex-row">
-                                <div className="flex-1 p-8 md:p-8 flex flex-col justify-start">
+                                <div className="flex-1 p-6 lg:p-8 flex flex-col justify-start">
                                     <h3 className="text-xl md:text-[24px] font-semibold text-black !leading-[100%] tracking-[-3%] mb-5">
                                         Instant Confirmations
                                     </h3>
@@ -100,7 +100,7 @@ const Feature3Page = () => {
                                 </div>
                                 <div className="w-full md:w-1/2 flex-shrink-0">
                                     <div className="bg-[#E5E5E5] h-64 md:h-full">
-                                        <img src="/images/heroplaceholder.png" alt="Instant Confirmations" className="w-full h-full object-cover" />
+                                        <img src="/images/heroplaceholder.png" draggable={false} alt="Instant Confirmations" className="w-full h-full object-cover" />
                                     </div>
                                 </div>
                             </div>

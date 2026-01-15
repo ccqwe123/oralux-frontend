@@ -17,7 +17,7 @@ const Feature4Page = () => {
                                 ORALUX FLAGSHIP FEATURES
                             </div>
                         </div>
-                        <h1 className="text-[32px] md:text-5xl lg:text-[64px] max-w-3xl mx-auto font-semibold text-[#1A1A1A] mb-6 leading-[36px] md:leading-[64px]">
+                        <h1 className="text-4xl md:text-5xl lg:text-[64px] max-w-3xl mx-auto font-semibold text-[#1A1A1A] mb-6 leading-[36px] md:leading-[64px]">
                             Modern Dental System with Inventory
                         </h1>
                         <p className="text-[#2E2E2E] text-base md:text-lg max-w-3xl mx-auto leading-relaxed">
@@ -29,7 +29,7 @@ const Feature4Page = () => {
                     {/* Image Placeholder - Full width on mobile */}
                     <div className="mb-16 md:mb-20 -mx-6 md:mx-0">
                         <div className="bg-[#E5E5E5] md:rounded-3xl aspect-video flex items-center justify-center relative overflow-hidden">
-                            <img src="/images/heroplaceholder.png" className="w-full h-full object-cover" alt="Financial Management" />
+                            <img src="/images/heroplaceholder.png" draggable={false} className="w-full h-full object-cover" alt="Financial Management" />
                         </div>
                     </div>
                 </div>
@@ -40,10 +40,10 @@ const Feature4Page = () => {
                 <div className="container mx-auto px-4 md:px-6 max-w-7xl">
                     {/* Section Header */}
                     <div className="mb-12">
-                        <h2 className="text-2xl md:text-3xl lg:text-[40px] font-semibold text-black leading-tight mb-8">
+                        <h2 className="text-[32px] lg:text-[40px] font-semibold text-black !leading-[1.2] lg:leading-[40px] mb-8">
                             Designed for Dental Professionals
                         </h2>
-                        <p className="text-black text-base md:text-[24px] max-w-6xl !leading-[130%]">
+                        <p className="text-black text-sm lg:text-[24px] max-w-6xl !leading-[130%]">
                             Oralux Helps Your Clinic Run Smoothly. From digital charting and patient management to billing and inventory control, everything is integrated in one easy-to-use platform.
                         </p>
                     </div>
@@ -162,7 +162,7 @@ const Feature4Page = () => {
                 <div className="container mx-auto px-4 md:px-6 max-w-7xl">
                     {/* Section Header */}
                     <div className="text-center mb-12">
-                        <h2 className="text-2xl md:text-3xl lg:text-[40px] font-semibold text-black leading-tight mb-4">
+                        <h2 className="text-[32px] lg:text-[40px] font-semibold text-black leading-tight mb-4">
                             How it works
                         </h2>
                         <p className="text-black/60 text-base md:text-lg max-w-4xl mx-auto leading-relaxed">
@@ -173,7 +173,7 @@ const Feature4Page = () => {
                     {/* Long Wide Image */}
                     <div className="mb-12 md:mb-16">
                         <div className="rounded-2xl overflow-hidden bg-[#E5E5E5] aspect-[3/1] md:aspect-[4/1]">
-                            <img src="/images/heroplaceholder.png" alt="How it works" className="w-full h-full object-cover" />
+                            <img src="/images/heroplaceholder.png" draggable={false} alt="How it works" className="w-full h-full object-cover" />
                         </div>
                     </div>
 
@@ -181,30 +181,30 @@ const Feature4Page = () => {
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-8">
                         {/* Card 1 */}
                         <div className="text-center">
-                            <h3 className="text-lg md:text-xl font-semibold text-black mb-3">
+                            <h3 className="text-xl font-semibold text-black mb-3">
                                 Quick and Easy Item Additions
                             </h3>
-                            <p className="text-black/60 text-sm md:text-base leading-relaxed">
+                            <p className="text-black/60 text-base leading-relaxed">
                                 Add new supplies or restock items instantly, keeping your inventory complete without interrupting clinic workflow.
                             </p>
                         </div>
 
                         {/* Card 2 */}
                         <div className="text-center">
-                            <h3 className="text-lg md:text-xl font-semibold text-black mb-3">
+                            <h3 className="text-xl font-semibold text-black mb-3">
                                 Automated Inventory Deduction
                             </h3>
-                            <p className="text-black/60 text-sm md:text-base leading-relaxed">
+                            <p className="text-black/60 text-base leading-relaxed">
                                 Every procedure automatically deducts the materials used from your inventory, ensuring stock levels are always accurate and up to date.
                             </p>
                         </div>
 
                         {/* Card 3 */}
                         <div className="text-center">
-                            <h3 className="text-lg md:text-xl font-semibold text-black mb-3">
+                            <h3 className="text-xl font-semibold text-black mb-3">
                                 Smart Stock Tracking and Alerts
                             </h3>
-                            <p className="text-black/60 text-sm md:text-base leading-relaxed">
+                            <p className="text-black/60 text-base leading-relaxed">
                                 Monitor usage in real time, get notifications for low or critical items, and plan ahead so your clinic never runs out of essential materials.
                             </p>
                         </div>
@@ -217,10 +217,10 @@ const Feature4Page = () => {
                 <div className="container mx-auto px-4 md:px-6 max-w-7xl">
                     {/* Section Header */}
                     <div className="mb-12">
-                        <h2 className="text-2xl md:text-3xl lg:text-[40px] font-semibold text-black leading-tight mb-4">
+                        <h2 className="text-[32px] lg:text-[40px] font-semibold text-black !leading-[1.2] lg:leading-[40px] mb-4">
                             Transform Your Clinic With Digital Tools
                         </h2>
-                        <p className="text-black/60 text-base md:text-lg max-w-3xl leading-relaxed">
+                        <p className="text-black/60 text-sm lg:text-lg max-w-3xl !leading-[1.2] lg:leading-[40px]">
                             Automate Routine Tasks. Replace manual processes with efficient, automated solutions designed specifically for dental teams.
                         </p>
                     </div>
@@ -228,7 +228,7 @@ const Feature4Page = () => {
                     {/* Image */}
                     <div className="mb-12 md:mb-16">
                         <div className="rounded-[16px] overflow-hidden bg-[#E5E5E5] w-full max-w-[1240px] h-auto md:h-[516px]">
-                            <img src="/images/heroplaceholder.png" alt="Transform Your Clinic" className="w-full h-full object-cover" />
+                            <img src="/images/heroplaceholder.png" draggable={false} alt="Transform Your Clinic" className="w-full h-full object-cover" />
                         </div>
                     </div>
 
